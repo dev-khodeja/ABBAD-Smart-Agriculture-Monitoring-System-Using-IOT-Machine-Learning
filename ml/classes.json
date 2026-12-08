@@ -1,0 +1,716 @@
+[
+ {
+  "id": 0,
+  "en": "rice leaf roller",
+  "bn": "ধানের পাতা মোড়ানো পোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 1,
+  "en": "rice leaf caterpillar",
+  "bn": "ধানের পাতা খেকো শুঁয়োপোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 2,
+  "en": "paddy stem maggot",
+  "bn": "ধানের কাণ্ড মাছির কীড়া",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 3,
+  "en": "asiatic rice borer",
+  "bn": "এশীয় ধানের মাজরা পোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 4,
+  "en": "yellow rice borer",
+  "bn": "হলুদ মাজরা পোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 5,
+  "en": "rice gall midge",
+  "bn": "ধানের গল মিজ পোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 6,
+  "en": "Rice Stemfly",
+  "bn": "ধানের কাণ্ড মাছি",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 7,
+  "en": "brown plant hopper",
+  "bn": "বাদামি গাছফড়িং",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 8,
+  "en": "white backed plant hopper",
+  "bn": "সাদাপিঠ গাছফড়িং",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 9,
+  "en": "small brown plant hopper",
+  "bn": "ছোট বাদামি গাছফড়িং",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 10,
+  "en": "rice water weevil",
+  "bn": "ধানের জলজ ঘুণপোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 11,
+  "en": "rice leafhopper",
+  "bn": "ধানের পাতা ফড়িং",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 12,
+  "en": "grain spreader thrips",
+  "bn": "ধানের থ্রিপস",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 13,
+  "en": "rice shell pest",
+  "bn": "ধানের খোসা পোকা",
+  "group": "rice",
+  "crop": "ধান"
+ },
+ {
+  "id": 14,
+  "en": "grub",
+  "bn": "মাটির সাদা গ্রাব পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 15,
+  "en": "mole cricket",
+  "bn": "মোল ক্রিকেট (মাটির ঝিঁঝিঁ পোকা)",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 16,
+  "en": "wireworm",
+  "bn": "ওয়্যারওয়ার্ম পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 17,
+  "en": "white margined moth",
+  "bn": "সাদা-কিনারা মথ",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 18,
+  "en": "black cutworm",
+  "bn": "কালো কাটুই পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 19,
+  "en": "large cutworm",
+  "bn": "বড় কাটুই পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 20,
+  "en": "yellow cutworm",
+  "bn": "হলুদ কাটুই পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 21,
+  "en": "red spider",
+  "bn": "লাল মাকড়",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 22,
+  "en": "corn borer",
+  "bn": "ভুট্টার মাজরা পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 23,
+  "en": "army worm",
+  "bn": "সৈনিক পোকা (আর্মি ওয়ার্ম)",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 24,
+  "en": "aphids",
+  "bn": "জাব পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 25,
+  "en": "Potosiabre vitarsis",
+  "bn": "পোটোসিয়া বিটল",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 26,
+  "en": "peach borer",
+  "bn": "পিচ কাণ্ড ছিদ্রকারী পোকা",
+  "group": "corn",
+  "crop": "ভুট্টা"
+ },
+ {
+  "id": 27,
+  "en": "english grain aphid",
+  "bn": "ইংলিশ গ্রেইন জাব পোকা",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 28,
+  "en": "green bug",
+  "bn": "সবুজ জাব পোকা (গ্রিনবাগ)",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 29,
+  "en": "bird cherry-oataphid",
+  "bn": "বার্ড চেরি-ওট জাব পোকা",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 30,
+  "en": "wheat blossom midge",
+  "bn": "গমের ফুলের মিজ পোকা",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 31,
+  "en": "penthaleus major",
+  "bn": "পেনথালিউস মেজর (লাল-পা মাকড়)",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 32,
+  "en": "longlegged spider mite",
+  "bn": "লম্বা-পা মাকড়",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 33,
+  "en": "wheat phloeothrips",
+  "bn": "গমের থ্রিপস",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 34,
+  "en": "wheat sawfly",
+  "bn": "গমের করাত-মাছি",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 35,
+  "en": "cerodonta denticornis",
+  "bn": "সেরোডোন্টা পাতা সুড়ঙ্গকারী মাছি",
+  "group": "wheat",
+  "crop": "গম"
+ },
+ {
+  "id": 36,
+  "en": "beet fly",
+  "bn": "বিট মাছি",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 37,
+  "en": "flea beetle",
+  "bn": "ফ্লি বিটল (ছোট লাফানো গুবরে পোকা)",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 38,
+  "en": "cabbage army worm",
+  "bn": "বাঁধাকপির সৈনিক পোকা",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 39,
+  "en": "beet army worm",
+  "bn": "বিটের সৈনিক পোকা",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 40,
+  "en": "Beet spot flies",
+  "bn": "বিট স্পট মাছি",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 41,
+  "en": "meadow moth",
+  "bn": "মিডো মথ (তৃণভূমির মথ)",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 42,
+  "en": "beet weevil",
+  "bn": "বিট ঘুণপোকা",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 43,
+  "en": "sericaorient alismots chulsky",
+  "bn": "সেরিকা ওরিয়েন্টালিস (গুবরে পোকা)",
+  "group": "beet",
+  "crop": "বিট"
+ },
+ {
+  "id": 44,
+  "en": "alfalfa weevil",
+  "bn": "আলফাআলফা ঘুণপোকা",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 45,
+  "en": "flax budworm",
+  "bn": "তিসির কুঁড়ি পোকা",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 46,
+  "en": "alfalfa plant bug",
+  "bn": "আলফাআলফা গাছ-পোকা",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 47,
+  "en": "tarnished plant bug",
+  "bn": "টার্নিশড গাছ-পোকা",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 48,
+  "en": "Locustoidea",
+  "bn": "পঙ্গপাল জাতীয় ফড়িং",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 49,
+  "en": "lytta polita",
+  "bn": "লিটা পোলিটা (ফোসকা বিটল)",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 50,
+  "en": "legume blister beetle",
+  "bn": "ডাল ফসলের ফোসকা বিটল",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 51,
+  "en": "blister beetle",
+  "bn": "ফোসকা বিটল",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 52,
+  "en": "therioaphis maculata Buckton",
+  "bn": "দাগযুক্ত আলফাআলফা জাব পোকা",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 53,
+  "en": "odontothrips loti",
+  "bn": "ওডোনটোথ্রিপস লোটি (থ্রিপস)",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 54,
+  "en": "Thrips",
+  "bn": "থ্রিপস",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 55,
+  "en": "alfalfa seed chalcid",
+  "bn": "আলফাআলফা বীজ ছিদ্রকারী পোকা",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 56,
+  "en": "Pieris canidia",
+  "bn": "ভারতীয় বাঁধাকপির সাদা প্রজাপতি",
+  "group": "alfalfa",
+  "crop": "আলফাআলফা"
+ },
+ {
+  "id": 57,
+  "en": "Apolygus lucorum",
+  "bn": "সবুজ গাছ-পোকা (এপোলিগাস)",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 58,
+  "en": "Limacodidae",
+  "bn": "স্লাগ শুঁয়োপোকা",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 59,
+  "en": "Viteus vitifoliae",
+  "bn": "আঙুরের ফাইলোক্সেরা",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 60,
+  "en": "Colomerus vitis",
+  "bn": "আঙুরের পাতা-গুটি মাকড়",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 61,
+  "en": "Brevipoalpus lewisi McGregor",
+  "bn": "ফ্ল্যাট মাইট (ব্রেভিপালপাস)",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 62,
+  "en": "oides decempunctata",
+  "bn": "দশ-ফোঁটা পাতা বিটল",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 63,
+  "en": "Polyphagotars onemus latus",
+  "bn": "হলুদ মাকড়",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 64,
+  "en": "Pseudococcus comstocki Kuwana",
+  "bn": "কমস্টক মিলিবাগ",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 65,
+  "en": "parathrene regalis",
+  "bn": "প্যারাথ্রিন কাণ্ড ছিদ্রকারী মথ",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 66,
+  "en": "Ampelophaga",
+  "bn": "আঙুরের স্ফিংক্স মথ",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 67,
+  "en": "Lycorma delicatula",
+  "bn": "দাগ-ডানা ল্যান্টার্নফ্লাই",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 68,
+  "en": "Xylotrechus",
+  "bn": "লম্বা-শিং কাণ্ড ছিদ্রকারী বিটল",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 69,
+  "en": "Cicadella viridis",
+  "bn": "সবুজ পাতা ফড়িং",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 70,
+  "en": "Miridae",
+  "bn": "মিরিডি গাছ-পোকা",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 71,
+  "en": "Trialeurodes vaporariorum",
+  "bn": "গ্রিনহাউস সাদামাছি",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 72,
+  "en": "Erythroneura apicalis",
+  "bn": "আঙুরের পাতা ফড়িং",
+  "group": "grape",
+  "crop": "আঙুর"
+ },
+ {
+  "id": 73,
+  "en": "Papilio xuthus",
+  "bn": "লেবুর সোয়ালোটেইল প্রজাপতি",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 74,
+  "en": "Panonchus citri McGregor",
+  "bn": "লেবুর লাল মাকড়",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 75,
+  "en": "Phyllocoptes oleiverus ashmead",
+  "bn": "লেবুর মরিচা মাকড়",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 76,
+  "en": "Icerya purchasi Maskell",
+  "bn": "তুলা-গদি স্কেল পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 77,
+  "en": "Unaspis yanonensis",
+  "bn": "ইয়ানোনেন্সিস স্কেল পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 78,
+  "en": "Ceroplastes rubens",
+  "bn": "লাল মোম স্কেল পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 79,
+  "en": "Chrysomphalus aonidum",
+  "bn": "গোলাকার স্কেল পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 80,
+  "en": "Parlatoria zizyphus Lucus",
+  "bn": "কালো পারলাটোরিয়া স্কেল",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 81,
+  "en": "Nipaecoccus vastalor",
+  "bn": "নিপাইকক্কাস মিলিবাগ",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 82,
+  "en": "Aleurocanthus spiniferus",
+  "bn": "কাঁটাযুক্ত সাদামাছি",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 83,
+  "en": "Tetradacus c Bactrocera minax",
+  "bn": "লেবুর ফল-মাছি (ব্যাকট্রোসেরা মিনাক্স)",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 84,
+  "en": "Dacus dorsalis(Hendel)",
+  "bn": "প্রাচ্য ফল-মাছি",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 85,
+  "en": "Bactrocera tsuneonis",
+  "bn": "ব্যাকট্রোসেরা সুনেওনিস (ফল-মাছি)",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 86,
+  "en": "Prodenia litura",
+  "bn": "তামাকের শুঁয়োপোকা (কাটুই)",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 87,
+  "en": "Adristyrannus",
+  "bn": "অ্যাড্রিস্টিরান্নাস (লেবুর পোকা)",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 88,
+  "en": "Phyllocnistis citrella Stainton",
+  "bn": "লেবুর পাতা সুড়ঙ্গকারী পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 89,
+  "en": "Toxoptera citricidus",
+  "bn": "বাদামি লেবু জাব পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 90,
+  "en": "Toxoptera aurantii",
+  "bn": "কালো লেবু জাব পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 91,
+  "en": "Aphis citricola Vander Goot",
+  "bn": "সবুজ লেবু জাব পোকা",
+  "group": "citrus",
+  "crop": "লেবুজাতীয় ফল"
+ },
+ {
+  "id": 92,
+  "en": "Scirtothrips dorsalis Hood",
+  "bn": "আমের থ্রিপস",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 93,
+  "en": "Dasineura sp",
+  "bn": "আমের মুকুল গল মিজ",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 94,
+  "en": "Lawana imitata Melichar",
+  "bn": "লাওয়ানা ফড়িং (মোমযুক্ত পাতা ফড়িং)",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 95,
+  "en": "Salurnis marginella Guerr",
+  "bn": "সালুর্নিস ফড়িং",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 96,
+  "en": "Deporaus marginatus Pascoe",
+  "bn": "আমের পাতা-মোড়ানো ঘুণপোকা",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 97,
+  "en": "Chlumetia transversa",
+  "bn": "আমের ডগা ছিদ্রকারী পোকা",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 98,
+  "en": "Mango flat beak leafhopper",
+  "bn": "আমের চ্যাপ্টা-ঠোঁট পাতা ফড়িং",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 99,
+  "en": "Rhytidodera bowrinii white",
+  "bn": "আমের কাণ্ড ছিদ্রকারী বিটল",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 100,
+  "en": "Sternochetus frigidus",
+  "bn": "আমের বিচি ঘুণপোকা",
+  "group": "mango",
+  "crop": "আম"
+ },
+ {
+  "id": 101,
+  "en": "Cicadellidae",
+  "bn": "পাতা ফড়িং (সিকাডেলিডি)",
+  "group": "mango",
+  "crop": "আম"
+ }
+]

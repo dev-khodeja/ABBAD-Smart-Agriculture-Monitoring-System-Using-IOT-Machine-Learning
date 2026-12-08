@@ -1,0 +1,6 @@
+torch
+torchvision
+timm
+flask
+pillow
+keras==3.13.2

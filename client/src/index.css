@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #07130D;
+  --ink: #EAF5EC;
+  --ink-soft: rgba(234, 245, 236, 0.72);
+  --ink-faint: rgba(234, 245, 236, 0.55);
+  --line: rgba(255, 255, 255, 0.12);
+  --glass: rgba(255, 255, 255, 0.06);
+  --lime: #C8F26B;
+  --emerald: #34D399;
+  --teal: #2DD4BF;
+  --sky: #7DD3FC;
+  --amber: #FFC857;
+  --rose: #FB7185;
+}
+
+html { background: var(--bg); }
+body {
+  font-family: 'Anek Bangla', 'Hind Siliguri', system-ui, sans-serif;
+  color: var(--ink);
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 520px at 8% -8%, rgba(52, 211, 153, 0.22), transparent 60%),
+    radial-gradient(760px 480px at 100% 4%, rgba(200, 242, 107, 0.12), transparent 60%),
+    radial-gradient(900px 600px at 50% 112%, rgba(45, 212, 191, 0.14), transparent 60%),
+    linear-gradient(180deg, #08170F 0%, #07130D 100%);
+  background-attachment: fixed;
+}
+
+.font-brand { font-family: 'Outfit', 'Anek Bangla', sans-serif; font-weight: 700; letter-spacing: 0.16em; }
+.font-display { font-family: 'Tiro Bangla', 'Anek Bangla', serif; font-weight: 400; letter-spacing: -0.01em; }
+
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.6);
+}
+
+/* padding stops Bangla glyphs from clipping */
+.grad-text { padding-block: .14em .1em; background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+
+.chip { display: inline-flex; align-items: center; gap: .35rem; border-radius: 999px; padding: .15rem .65rem; font-size: .8rem; font-weight: 600; border: 1px solid var(--line); }
+
+.btn {
+  border-radius: .85rem; padding: .55rem 1.1rem; font-weight: 600;
+  background: linear-gradient(135deg, #34D399, #C8F26B); color: #062014;
+  transition: transform .15s ease, filter .15s ease;
+}
+.btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.btn:disabled { opacity: .5; transform: none; }
+.btn-ghost { background: var(--glass); color: var(--ink); border: 1px solid var(--line); }
+
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .5s ease both; }
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.live-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise, .live-dot { animation: none; }
+  .btn { transition: none; }
+}
+
+input::placeholder { color: var(--ink-faint); }
